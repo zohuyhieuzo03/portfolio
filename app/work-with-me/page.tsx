@@ -49,13 +49,13 @@ const recentPosts = [
 const offers = [
   {
     name: "Sponsored LinkedIn post",
-    price: "from $150",
+    price: "from $300",
     detail:
       "One post on my personal LinkedIn, written in my own words after I've used the product. Can include a launch, a feature, or a comparison.",
   },
   {
     name: "Hands-on review",
-    price: "from $250",
+    price: "on request",
     detail:
       "I use the product on real work for about a week, then write a longer post with what worked, what didn't, and the numbers.",
   },
@@ -123,8 +123,8 @@ export default function WorkWithMe() {
             </CardHeader>
             <CardContent className="space-y-3 text-gray-700">
               <p>
-                1,900+ LinkedIn connections, mostly software engineers in Vietnam, at companies like FPT Software,
-                Grab, MoMo, Shopee, NAB and Axon.
+                2,100 LinkedIn followers, mostly software engineers in Vietnam, at companies like FPT Software,
+                Grab, MoMo, Shopee, NAB and Axon. Posts average about 4,700 impressions.
               </p>
               <p>TechJobs.vn reaches people looking for tech jobs in Vietnam.</p>
             </CardContent>
