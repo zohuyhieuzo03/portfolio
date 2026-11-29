@@ -14,6 +14,7 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://portfolio-nguyen-huy-hieu.vercel.app"),
   title: "Nguyễn Huy Hiệu (Nguyen Huy Hieu) - Software Engineer at OPSWAT",
   description: "Software Engineer at OPSWAT and founder of techjobs.vn, with expertise in Python, Golang, React, and Flutter. Award-winning competitive programmer with strong background in data structures and algorithms.",
 };
