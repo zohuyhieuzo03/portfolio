@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: "Work with me | Nguyen Huy Hieu",
   description:
     "Sponsored posts and reviews of AI agents and dev tools by Nguyen Huy Hieu, software engineer at OPSWAT and founder of TechJobs.vn. Audience: software engineers in Vietnam.",
-  alternates: { canonical: "/work-with-me" },
+  alternates: { canonical: "https://greyscope.fyi/work-with-me/" },
   openGraph: {
     title: "Work with Nguyen Huy Hieu",
     description:
